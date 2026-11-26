@@ -1,5 +1,14 @@
 const CACHE_NAME = 'rishi-music-pro30-v1';
-const ASSETS = ['./', './index.html', './style.css', './app.js', './manifest.json', './icon-192.png', './icon-512.png'];
+const ASSETS = [
+    './',
+    './index.html',
+    './style.css',
+    './app.js',
+    './voice-dj.js',
+    './manifest.json',
+    './icon-192.png',
+    './icon-512.png'
+];
 
 self.addEventListener('install', (event) => {
     event.waitUntil(
